@@ -33,5 +33,5 @@ Verdicts: **Install** (safe, useful, no overlap), **Maybe** (useful but needs a 
 
 ## After the verdict
 
-- Install nothing yourself unless the user asked you to. For an approved install: read the files first, turn telemetry off, pin the version, and note what was installed and where.
+- This skill never installs anything. It hands the verdict to the user, who decides. If they install it themselves, suggest they read the files first, turn telemetry off and pin the version.
 - Then ask what the idea is an instance of. Even a Skip can carry a concept worth applying elsewhere in the user's work. List those as concrete moves, not vibes.

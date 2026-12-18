@@ -1,6 +1,6 @@
 {
   "name": "tool-vetting",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Vet an AI tool, repo, package, MCP server or plugin before installing it: check the pitch against primary sources, confirm the package really exists, and trace where your data goes. One verdict table: Install, Maybe, Skip or Don't.",
   "author": {
     "name": "park11innyc-lgtm",
