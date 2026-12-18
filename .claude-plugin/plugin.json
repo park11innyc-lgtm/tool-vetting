@@ -1,0 +1,16 @@
+{
+  "name": "tool-vetting",
+  "version": "1.0.0",
+  "description": "Vet an AI tool, repo, package, MCP server or plugin before installing it: check the pitch against primary sources, confirm the package really exists, and trace where your data goes. One verdict table: Install, Maybe, Skip or Don't.",
+  "author": {
+    "name": "park11innyc-lgtm",
+    "url": "https://github.com/park11innyc-lgtm"
+  },
+  "homepage": "https://github.com/park11innyc-lgtm/tool-vetting",
+  "repository": "https://github.com/park11innyc-lgtm/tool-vetting",
+  "license": "MIT",
+  "keywords": ["security", "supply-chain", "due-diligence", "mcp", "packages"],
+  "privacyPolicyUrl": "https://github.com/park11innyc-lgtm/tool-vetting/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/park11innyc-lgtm/tool-vetting/issues",
+  "documentationUrl": "https://github.com/park11innyc-lgtm/tool-vetting/blob/main/README.md"
+}

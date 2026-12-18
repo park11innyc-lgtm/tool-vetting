@@ -1,0 +1,14 @@
+{
+  "name": "tool-vetting",
+  "owner": {
+    "name": "park11innyc-lgtm"
+  },
+  "plugins": [
+    {
+      "name": "tool-vetting",
+      "source": "./",
+      "description": "Vet AI tools, repos and packages before installing them."
+    }
+  ],
+  "description": "A Claude skill for vetting AI tools, repos and packages before you install them."
+}
